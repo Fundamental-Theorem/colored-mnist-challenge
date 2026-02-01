@@ -2,6 +2,10 @@
 
 This project tackles a variant of the MNIST digit classification problem where test images are increasingly degraded (easy, medium, hard). The goal is to design an effective convolutional neural network (CNN) and appropriate data preprocessing to maintain strong classification performance despite image degradation.
 
+<p align="center">
+  <img src="images/colored_mnist_sample_image.png" width="400">
+</p>
+
 ## Approach
 
 1. **Data Loading**
